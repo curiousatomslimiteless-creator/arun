@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Profile — Class 10 Student</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial; margin:0; background:linear-gradient(180deg,#071028 0%, #071229 60%); color:#e6eef6; -webkit-font-smoothing:antialiased}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:18px;overflow:hidden;flex:0 0 120px;background:linear-gradient(135deg,var(--accent),#4f46e5);display:grid;place-items:center;font-weight:700;font-size:22px}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{font-size:28px;margin:0 0 6px}
+    p.lead{color:var(--muted);margin:0}
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 20px rgba(2,6,23,0.6);margin-top:18px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .achievements{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .badge{background:var(--glass);padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);min-width:110px;text-align:center}
+    .badge .title{font-weight:700}
+    .skills{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .skill{background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-size:13px}
+    .score{font-weight:700;color:var(--accent)}
+    aside .card{position:sticky;top:24px}
+    .contact-row{display:flex;gap:8px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#021124;font-weight:700;border:none;cursor:pointer}
+    footer{margin-top:20px;color:var(--muted);font-size:13px}
+    /* responsive */
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.avatar{width:96px;height:96px;flex:0 0 96px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">
+        <!-- Replace `profile.jpg` with your photo file in the same folder -->
+        <img src="profile.jpg" alt="Your photo" onerror="this.style.display='none'">
+        <span style="display:none">V</span>
+      </div>
+      <div>
+        <h1>I'm a Class 10 Student</h1>
+        <p class="lead">I play Kabaddi, Volleyball and Kho-Kho. Welcome to my personal page.</p>
+        <div class="achievements" aria-label="Achievements">
+          <div class="badge"><div class="title">Kabaddi</div><div>2nd Prize</div></div>
+          <div class="badge"><div class="title">Volleyball</div><div>3rd Prize</div></div>
+          <div class="badge"><div class="title">Kho-kho</div><div>1st Prize</div></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2 style="margin-top:0">About Me</h2>
+          <p>Hi — I'm a student in 10th grade who loves sports and learning new things. I compete in team sports and enjoy practicing every day. I also like exploring simple tech projects and school activities.</p>
+
+          <h3 style="margin-top:16px">Skills & Interests</h3>
+          <div class="skills">
+            <div class="skill">Team Sports</div>
+            <div class="skill">Discipline</div>
+            <div class="skill">Fitness</div>
+            <div class="skill">School Projects</div>
+          </div>
+
+          <h3 style="margin-top:16px">Notable Achievements</h3>
+          <ul>
+            <li><strong>Kabaddi</strong> — 2nd Prize at school tournament</li>
+            <li><strong>Volleyball</strong> — 3rd Prize</li>
+            <li><strong>Kho-kho</strong> — 1st Prize</li>
+          </ul>
+
+          <h3 style="margin-top:16px">Gallery</h3>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div style="width:110px;height:70px;background:rgba(255,255,255,0.02);border-radius:8px;display:grid;place-items:center">Photo 1</div>
+            <div style="width:110px;height:70px;background:rgba(255,255,255,0.02);border-radius:8px;display:grid;place-items:center">Photo 2</div>
+            <div style="width:110px;height:70px;background:rgba(255,255,255,0.02);border-radius:8px;display:grid;place-items:center">Photo 3</div>
+          </div>
+
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2 style="margin-top:0">Coach's Message</h2>
+          <blockquote style="color:var(--muted);margin:0;padding-left:12px;border-left:3px solid rgba(255,255,255,0.04)">"Keep practicing, stay disciplined, and be a team player."</blockquote>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Quick Stats</h3>
+          <p>Age: <span class="score">—</span></p>
+          <p>Class: <span class="score">10</span></p>
+          <p>Favorite Sport: <span class="score">Kabaddi</span></p>
+
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+          <h3>Contact</h3>
+          <p style="color:var(--muted);font-size:14px;margin:6px 0">Share this page with friends or print for school use.</p>
+          <div class="contact-row">
+            <button class="btn" onclick="copyProfile()">Copy Profile Text</button>
+          </div>
+          <p id="copied" style="display:none;color:#7ef6ff;margin-top:8px">Profile text copied to clipboard.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3 style="margin-top:0">How to use</h3>
+          <ol style="color:var(--muted);padding-left:18px">
+            <li>Save this file as <code>index.html</code>.</li>
+            <li>Put a photo named <code>profile.jpg</code> in the same folder (optional).</li>
+            <li>Open the file in your browser to view or share it.</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div style="text-align:center;margin-top:18px">Made with ❤️ — Your Student Profile</div>
+    </footer>
+  </div>
+
+  <script>
+    function copyProfile(){
+      const text = `Class 10 Student — Achievements:\nKabaddi: 2nd Prize\nVolleyball: 3rd Prize\nKho-kho: 1st Prize`;
+      navigator.clipboard?.writeText(text).then(()=>{
+        document.getElementById('copied').style.display='block';
+        setTimeout(()=>document.getElementById('copied').style.display='none',2000);
+      }).catch(()=>alert('Could not copy — try selecting text manually.'))
+    }
+  </script>
+</body>
+</html>
